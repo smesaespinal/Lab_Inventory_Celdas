@@ -1,0 +1,5 @@
+{
+  "name": "LabInventory AI",
+  "description": "Gestión inteligente de inventario de laboratorio con búsqueda semántica impulsada por Gemini.",
+  "requestFramePermissions": []
+}
